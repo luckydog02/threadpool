@@ -1,0 +1,23 @@
+﻿  正在验证源
+  正在将源远程复制到“192.168.58.128”
+  正在验证体系结构
+  正在验证体系结构
+  正在启动远程生成
+  正在编译源:
+  main.cpp
+D:\codeinvs\my_linux01-restart\my_linux01-restart\taskqueue.h(33,24): warning : conversion from ‘std::queue<Task>::size_type’ {aka ‘long unsigned int’} to ‘int’ may change value [-Wconversion]
+D:\codeinvs\my_linux01-restart\my_linux01-restart\taskqueue.h(33,24): warning :    33 |   return taskQueue.size();
+D:\codeinvs\my_linux01-restart\my_linux01-restart\taskqueue.h(33,24): warning :       |          ~~~~~~~~~~~~~~^~
+  taskqueue.cpp
+D:\codeinvs\my_linux01-restart\my_linux01-restart\taskqueue.h(33,24): warning : conversion from ‘std::queue<Task>::size_type’ {aka ‘long unsigned int’} to ‘int’ may change value [-Wconversion]
+D:\codeinvs\my_linux01-restart\my_linux01-restart\taskqueue.h(33,24): warning :    33 |   return taskQueue.size();
+D:\codeinvs\my_linux01-restart\my_linux01-restart\taskqueue.h(33,24): warning :       |          ~~~~~~~~~~~~~~^~
+  threadpool.cpp
+D:\codeinvs\my_linux01-restart\my_linux01-restart\taskqueue.h(33,24): warning : conversion from ‘std::queue<Task>::size_type’ {aka ‘long unsigned int’} to ‘int’ may change value [-Wconversion]
+D:\codeinvs\my_linux01-restart\my_linux01-restart\taskqueue.h(33,24): warning :    33 |   return taskQueue.size();
+D:\codeinvs\my_linux01-restart\my_linux01-restart\taskqueue.h(33,24): warning :       |          ~~~~~~~~~~~~~~^~
+D:\codeinvs\my_linux01-restart\my_linux01-restart\threadpool.cpp(119,15): warning : deleting ‘void*’ is undefined [-Wdelete-incomplete]
+D:\codeinvs\my_linux01-restart\my_linux01-restart\threadpool.cpp(119,15): warning :   119 |   delete task.arg;
+D:\codeinvs\my_linux01-restart\my_linux01-restart\threadpool.cpp(119,15): warning :       |               ^~~
+  正在链接对象
+  my_linux01-restart.vcxproj -> D:\codeinvs\my_linux01-restart\my_linux01-restart\bin\x64\Debug\my_linux01-restart.out
